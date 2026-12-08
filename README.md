@@ -114,8 +114,8 @@ npx playwright --version
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/iamshaibaz/saucedemo-e2e-tests.git
+cd saucedemo-e2e-tests
 ```
 
 ### 2. Install dependencies
