@@ -214,7 +214,7 @@ npx playwright show-report
 
 ## 👤 Author
 
-**<Shaibaz Mohammed>**
+**Shaibaz Mohammed**
 Playwright Automation
 
 
